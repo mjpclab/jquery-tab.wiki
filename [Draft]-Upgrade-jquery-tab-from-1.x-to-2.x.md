@@ -37,3 +37,16 @@ Options in 1.x | Changed in 2.x
 `getPage` | Renamed to `getPanel`.
 `addTabPage` | Renamed to `addTabItem`.
 `insertTabPage` | Renamed to `insertTabItem`.
+
+# Changed Concept
+All tab "page"s are now "panel"s. This rename helps to:
+* Preventing mix with html "page"
+* Align with the "tabpanel" role in ARIA standard
+
+# New Features
+## vertical labels by `mode`
+## nested tab works with default theme
+## `data-` attribute options
+## auto enable
+## save load callback
+## ARIA integrated
