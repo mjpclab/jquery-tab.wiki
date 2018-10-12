@@ -46,14 +46,14 @@ All tab "page"s are now "panel"s. This rename helps to:
 # Use default theme
 In 1.x, there are 2 ways to use default theme:
 * importing module `jquery-tab/with-css` instead of `jquery-tab`
-* manually import CSS from `src/css/`
+* manually import CSS files from `src/css/`
 
 In 2.x, there are 2 ways to use default theme:
 * importing module `jquery-tab/src/built/theme/gray` which contains CSS only
-* manually import CSS from `dist/theeme/`
+* manually import single CSS theme file from `dist/theme/`
 
 # New Features
-## vertical labels by `mode`
+## vertical labels by `mode` option
 Specifying `mode` option to "vertical" will add vertical class to tab container.
 Default theme has implemented the vertical label container UI correctly.
 Notice that vertical style is implemented by CSS flex features, which means old browsers like IE10-, Chrome 20- and Firefox 27- are not supported.
@@ -62,7 +62,7 @@ Notice that vertical style is implemented by CSS flex features, which means old 
 Now nested tab container works. See demo at `demo/simple-vert-tabs.html`.
 
 ## `data-` attribute options
-Options can now be specified on "region" container(the wrapper of tab content source), by html attribute with prefix "data-" and words are separated by "-":
+Options can now be specified on "region" container(the wrapper of tab content source), by html attribute with prefix "data-" and words are in lower case, separated by "-":
 ```html
 <div class="region" data-active-index="1">
 	......
