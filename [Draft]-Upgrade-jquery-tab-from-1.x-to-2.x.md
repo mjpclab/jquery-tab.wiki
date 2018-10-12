@@ -43,10 +43,44 @@ All tab "page"s are now "panel"s. This rename helps to:
 * Preventing mix with html "page"
 * Align with the "tabpanel" role in ARIA standard
 
+# Use default theme
+In 1.x, there are 2 ways to use default theme:
+* importing module `jquery-tab/with-css` instead of `jquery-tab`
+* manually import CSS from `src/css/`
+
+In 2.x, there are 2 ways to use default theme:
+* importing module `jquery-tab/src/built/theme/gray` which contains CSS only
+* manually import CSS from `dist/theeme/`
+
 # New Features
 ## vertical labels by `mode`
+Specifying `mode` option to "vertical" will add vertical class to tab container.
+Default theme has implemented the vertical label container UI correctly.
+Notice that vertical style is implemented by CSS flex features, which means old browsers like IE10-, Chrome 20- and Firefox 27- are not supported.
+
 ## nested tab works with default theme
+Now nested tab container works. See demo at `demo/simple-vert-tabs.html`.
+
 ## `data-` attribute options
+Options can now be specified on "region" container(the wrapper of tab content source), by html attribute with prefix "data-" and words are separated by "-":
+```html
+<div class="region" data-active-index="1">
+	......
+</div>
+```
+
 ## auto enable
+Region containers that has class `tab-region` will apply jquery-tab plugin automatically.
+
+That would be convenient if using this class name with attribute options. Then no javascript code is needed in most cases:
+```html
+<div class="tab-region" data-active-index="1">
+	......
+</div>
+```
+
 ## save load callback
+Specifying option `fnSaveIndex` and `fnLoadIndex` to customize the save/load current active tab index logic.
+
 ## ARIA integrated
+ARIA support is now integrated to jquery-tab.
