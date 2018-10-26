@@ -30,7 +30,7 @@ var controller = $('.tab-container').data('tab-controller');
 ```
 
 ## Changed controller Methods
-Options in 1.x | Changed in 2.x
+Methods in 1.x | Changed in 2.x
 ----------------|----------------------
 `getTopLabel` | Renamed to `getHeaderLabel`.
 `getBottomLabel` | Renamed to `getFooterLabel`.
