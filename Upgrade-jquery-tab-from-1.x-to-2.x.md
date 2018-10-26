@@ -4,6 +4,7 @@ Options in 1.x | Changed in 2.x
 ----------------|----------------------
 `fnShowPageItem` | Renamed to `fnShowPanelItem`.
 `fnHidePageItem` | Renamed to `fnHidePanelItem`.
+`titleContentFilter` | Renamed to `fnGetTitleContent`.
 `showTopLabelContainer` | Renamed to `showHeaderLabelContainer`.
 `showBottomLabelContainer` | Renamed to `showFooterLabelContainer`.
 `showTopLabelContainer` | Renamed to `showHeaderLabelContainer`.
